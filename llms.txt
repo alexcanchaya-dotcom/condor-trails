@@ -1,0 +1,38 @@
+# Condor Trails
+
+> Condor Trails is an English-language travel company based in Dublin. We arrange tailor-made tours in Peru and across Latin America. Prices are on request. To enquire, use the form on this website.
+
+The public website is https://condortrails.com. Condor Trails was founded by Aleksander Canchaya.
+
+## Sample trips
+
+These are sample itineraries. Every trip is tailored. Prices are on request. Use the enquiry form on each trip page, or the main quote form.
+
+- [Classic Peru](https://condortrails.com/trips/classic-peru.html): a 10-day sample journey through Lima, the Sacred Valley, Machu Picchu, Cusco and Lake Titicaca.
+- [Peru and Bolivia](https://condortrails.com/trips/peru-bolivia.html): a 14-day sample journey combining Peru with Bolivia, including the Uyuni salt flats.
+- [Grand Latin America](https://condortrails.com/trips/grand-south-america.html): a 21-day sample journey across several South American countries.
+- [Cancun and Riviera Maya](https://condortrails.com/trips/cancun.html)
+- [Dominican Republic](https://condortrails.com/trips/dominican-republic.html)
+
+Further Peru itineraries, including Highland Heritage and an Inca Trail option arranged on request, are listed on the Peru page.
+
+## Destinations
+
+- [Peru](https://condortrails.com/peru.html)
+- [Bolivia](https://condortrails.com/bolivia.html)
+- [Patagonia](https://condortrails.com/patagonia.html)
+- [Colombia](https://condortrails.com/colombia.html)
+- [Ecuador](https://condortrails.com/ecuador.html)
+- [Argentina](https://condortrails.com/argentina.html)
+
+## Enquire
+
+- [Request a quote](https://condortrails.com/quote.html)
+- [Trip planner](https://condortrails.com/planner.html)
+- [Frequently asked questions](https://condortrails.com/faq.html)
+
+## Optional pages
+
+- [Blog](https://condortrails.com/blog.html)
+- [Recipes](https://condortrails.com/recipes.html)
+- [Privacy policy](https://condortrails.com/privacy.html)

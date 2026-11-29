@@ -50,7 +50,7 @@ fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"/></noscript>
 Replace YOUR_PIXEL_ID with your actual Meta Pixel ID -->
-<script type="application/ld+json">
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "TouristTrip",
@@ -137,9 +137,30 @@ Replace YOUR_PIXEL_ID with your actual Meta Pixel ID -->
     "@type": "TravelAgency",
     "name": "Condor Trails",
     "url": "https://condortrails.com"
-  }
+  },
+  "url": "https://condortrails.com/trips/peru-bolivia.html"
 }
-</script>
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://condortrails.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Peru and Bolivia",
+      "item": "https://condortrails.com/trips/peru-bolivia.html"
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 
@@ -810,7 +831,7 @@ Replace YOUR_PIXEL_ID with your actual Meta Pixel ID -->
         <div class="footer-col-title">Support</div>
         <ul class="footer-links" role="list">
           <li><a href="../index.html#contact">Contact</a></li>
-          <li><a href="../index.html#contact">FAQ</a></li>
+          <li><a href="../faq.html">FAQ</a></li>
           <li><a href="../index.html#contact">Travel Insurance</a></li>
           <li><a href="../terms.html">Terms &amp; Conditions</a></li>
           <li><a href="../privacy.html">Privacy Policy</a></li>
