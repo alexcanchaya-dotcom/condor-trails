@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Private, tailor-made Peru trips designed by Al McAllen in Dublin. Classic Peru, an Inca Trail option on request, and Peru and Bolivia. Prices on request.">
+  <title>Private Peru trips | Condor Trails</title>
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="canonical" href="https://condortrails.com/private-peru.html">
+  <meta property="og:site_name" content="Condor Trails">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Private Peru trips | Condor Trails">
+  <meta property="og:description" content="Private, tailor-made Peru trips designed by Al McAllen in Dublin. Prices on request.">
+  <meta property="og:url" content="https://condortrails.com/private-peru.html">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1526392060635-9d6019884377?w=1200&q=80">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./trips.css">
+
+  <style>
+    .nav {
+      background: color-mix(in oklch, var(--color-bg) 94%, transparent);
+      backdrop-filter: blur(20px);
+    }
+
+    .landing-nav-links {
+      display: flex;
+      align-items: center;
+      gap: var(--space-5);
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .landing-nav-links a {
+      font-family: var(--font-body);
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--color-text);
+      text-decoration: none;
+    }
+
+    .landing-nav-links a:hover {
+      color: var(--color-primary);
+    }
+
+    .landing-hero {
+      position: relative;
+      min-height: 88vh;
+      display: flex;
+      align-items: center;
+      padding-top: calc(80px + var(--space-10));
+      padding-bottom: var(--space-16);
+      color: #fff;
+      background:
+        linear-gradient(180deg, rgba(18, 16, 12, 0.35) 0%, rgba(18, 16, 12, 0.62) 55%, rgba(18, 16, 12, 0.78) 100%),
+        url("https://images.unsplash.com/photo-1526392060635-9d6019884377?w=1920&q=80") center / cover no-repeat;
+    }
+
+    .landing-hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.9fr);
+      gap: var(--space-12);
+      align-items: start;
+    }
+
+    .landing-kicker {
+      font-family: var(--font-body);
+      font-size: var(--text-xs);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: var(--space-4);
+      opacity: 0.9;
+    }
+
+    .landing-hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5vw, 4.2rem);
+      font-weight: 500;
+      font-style: italic;
+      line-height: 1.05;
+      margin-bottom: var(--space-5);
+      color: #fff;
+    }
+
+    .landing-hero-lead {
+      font-family: var(--font-body);
+      font-size: var(--text-lg);
+      line-height: 1.6;
+      max-width: 38rem;
+      margin-bottom: var(--space-6);
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .landing-hero-note {
+      font-family: var(--font-body);
+      font-size: var(--text-sm);
+      opacity: 0.85;
+      margin-top: var(--space-4);
+    }
+
+    .landing-form-card {
+      background: var(--color-surface);
+      color: var(--color-text);
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--color-border);
+      padding: var(--space-7);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .landing-form-card h2 {
+      font-family: var(--font-display);
+      font-size: var(--text-xl);
+      font-weight: 600;
+      margin-bottom: var(--space-2);
+      color: var(--color-text);
+    }
+
+    .landing-form-card .landing-form-intro {
+      font-family: var(--font-body);
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+      margin-bottom: var(--space-6);
+      line-height: 1.55;
+    }
+
+    .landing-form-card .form-success {
+      color: var(--color-text);
+    }
+
+    .landing-section {
+      padding-block: clamp(var(--space-12), 7vw, var(--space-20));
+    }
+
+    .landing-section--offset {
+      background: var(--color-surface-offset);
+    }
+
+    .landing-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+      gap: var(--space-10);
+      align-items: center;
+    }
+
+    .landing-split.reverse {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    }
+
+    .landing-split.reverse .landing-copy { order: 2; }
+    .landing-split.reverse .landing-photo { order: 1; }
+
+    .landing-photo {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+    }
+
+    .landing-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .landing-copy .section-eyebrow {
+      margin-bottom: var(--space-3);
+    }
+
+    .landing-copy h2 {
+      font-family: var(--font-display);
+      font-size: var(--text-3xl);
+      font-weight: 500;
+      line-height: 1.15;
+      margin-bottom: var(--space-4);
+    }
+
+    .landing-copy p {
+      font-family: var(--font-body);
+      font-size: var(--text-base);
+      color: var(--color-text-muted);
+      line-height: 1.7;
+      margin-bottom: var(--space-4);
+      max-width: 42rem;
+    }
+
+    .landing-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      margin-top: var(--space-6);
+    }
+
+    .landing-about {
+      max-width: 46rem;
+    }
+
+    .landing-footer {
+      padding-block: var(--space-10);
+      border-top: 1px solid var(--color-divider);
+    }
+
+    .landing-footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-5);
+      align-items: flex-start;
+    }
+
+    .landing-footer p,
+    .landing-footer a {
+      font-family: var(--font-body);
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+      line-height: 1.6;
+    }
+
+    .landing-footer a { color: var(--color-primary); }
+
+    .landing-mobile-nav {
+      display: none;
+    }
+
+    @media (max-width: 900px) {
+      .landing-hero-grid,
+      .landing-split,
+      .landing-split.reverse {
+        grid-template-columns: 1fr;
+      }
+
+      .landing-split.reverse .landing-copy,
+      .landing-split.reverse .landing-photo {
+        order: unset;
+      }
+
+      .landing-hero {
+        min-height: 0;
+      }
+
+      .nav-links.landing-nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#enquire" class="skip-to-content">Skip to enquiry form</a>
+
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#top" class="nav-logo" aria-label="Condor Trails, top of page">
+          <svg class="nav-logo-icon" viewBox="0 0 48 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <ellipse cx="24" cy="16" rx="4.5" ry="3" fill="currentColor"/>
+            <path d="M19.5 16 C14 13 8 10 2 12 C6 14 9 15.5 11 16 C9 16 5 16.5 1 19 C5 18 10 17.5 14 17 C11 19 8 22 6 25 C9 22 13 19 17 17.5 C18 17 19 16.5 19.5 16Z" fill="currentColor"/>
+            <path d="M28.5 16 C34 13 40 10 46 12 C42 14 39 15.5 37 16 C39 16 43 16.5 47 19 C43 18 38 17.5 34 17 C37 19 40 22 42 25 C39 22 35 19 31 17.5 C30 17 29 16.5 28.5 16Z" fill="currentColor"/>
+            <path d="M22 19 L21 26 L24 23 L27 26 L26 19Z" fill="currentColor" opacity="0.8"/>
+            <ellipse cx="24" cy="13.5" rx="2.2" ry="1.8" fill="currentColor"/>
+          </svg>
+          <span class="nav-logo-text">Condor Trails</span>
+        </a>
+
+        <ul class="nav-links landing-nav-links" role="list">
+          <li><a href="#inca-trail">Private Inca Trail</a></li>
+          <li><a href="#tailor-made-peru">Tailor-made Peru</a></li>
+          <li><a href="#peru-bolivia">Peru and Bolivia</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="#enquire" class="btn btn-primary nav-cta">Enquire</a>
+          <button class="nav-menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="nav-mobile" id="mobileNav" role="dialog" aria-label="Navigation menu" aria-modal="true">
+    <button class="nav-mobile-close" id="mobileNavClose" aria-label="Close navigation menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+    <ul class="nav-mobile-links" role="list">
+      <li><a href="#inca-trail" onclick="closeMobileNav()">Private Inca Trail</a></li>
+      <li><a href="#tailor-made-peru" onclick="closeMobileNav()">Tailor-made Peru</a></li>
+      <li><a href="#peru-bolivia" onclick="closeMobileNav()">Peru and Bolivia</a></li>
+      <li><a href="#al" onclick="closeMobileNav()">Meet Al</a></li>
+    </ul>
+    <div style="margin-top: var(--space-8);">
+      <a href="#enquire" onclick="closeMobileNav()" class="btn btn-primary" style="width: 100%; justify-content: center;">Enquire</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="landing-hero" aria-labelledby="landing-title">
+      <div class="container">
+        <div class="landing-hero-grid">
+          <div>
+            <p class="landing-kicker">Condor Trails, designed in Dublin</p>
+            <h1 id="landing-title">A private Peru trip, planned with you</h1>
+            <p class="landing-hero-lead">Al McAllen designs tailor-made journeys through Peru. Tell him your dates, who is travelling, and what you hope to see. He will come back with a written outline. Prices are on request.</p>
+            <p class="landing-hero-note">Starting points include Classic Peru, an Inca Trail departure on request, and Peru and Bolivia. Every itinerary is tailored. This is not a booking platform.</p>
+          </div>
+
+          <div class="landing-form-card" id="enquire">
+            <h2 id="enquire-heading">Start an enquiry</h2>
+            <p class="landing-form-intro">Share a few details and Al will reply with a personal plan. Prices are on request.</p>
+
+            <div class="contact-form trip-inquiry-form-wrap" id="tripInquiryWrap">
+              <div class="form-success" id="tripInquirySuccess">
+                <div class="success-icon" aria-hidden="true">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="20 6 9 17 4 12"/>
+                  </svg>
+                </div>
+                <div class="success-title">Open your email to send this request</div>
+                <p class="success-message">Your email app should have opened with a message to info@condortrails.com. Please send it to complete your request. If it did not open, email us at <a href="mailto:info@condortrails.com">info@condortrails.com</a>.</p>
+              </div>
+
+              <!--
+                TODO-ALCONFIRM: The enquiry address is pending Al. This form uses the
+                same mailto target as the rest of the site (info@condortrails.com).
+                Do not change the address until Al confirms the inbox he reads.
+                TODO: Replace this mailto: fallback with a form-service endpoint
+                (for example a Formspree form action) once an account is configured.
+              -->
+              <form
+                id="tripInquiryForm"
+                class="trip-inquiry-form"
+                data-trip-name="Private Peru landing"
+                onsubmit="handleTripInquirySubmit(event)"
+                aria-label="Enquiry form for a private Peru trip"
+              >
+                <input type="hidden" name="Trip" value="Private Peru landing">
+                <input type="hidden" name="Source" value="private-peru.html">
+
+                <div class="form-group">
+                  <label class="form-label" for="landing-name">Your name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="landing-name" name="Name" class="form-input" placeholder="Your name" required autocomplete="name">
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="landing-email">Email <span aria-hidden="true">*</span></label>
+                  <input type="email" id="landing-email" name="Email" class="form-input" placeholder="you@example.com" required autocomplete="email">
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="landing-interest">Which trip are you thinking about?</label>
+                  <select id="landing-interest" name="Interest" class="form-input">
+                    <option value="" selected>Choose a starting point</option>
+                    <option value="inca-trail">Private Inca Trail, on request</option>
+                    <option value="tailor-made-peru">Tailor-made Peru, including Classic Peru</option>
+                    <option value="peru-bolivia">Peru and Bolivia</option>
+                    <option value="other">Something else, or not sure yet</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="landing-dates">Preferred dates <span class="optional">(optional)</span></label>
+                  <input type="text" id="landing-dates" name="Dates" class="form-input" placeholder="For example, June 2027, or flexible" autocomplete="off">
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="landing-message">Message <span class="optional">(optional)</span></label>
+                  <textarea id="landing-message" name="Message" class="form-textarea" rows="4" placeholder="Who is travelling, and what you would like the trip to include"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Send enquiry</button>
+                <p class="trip-inquiry-note">This opens an email to info@condortrails.com. Please send it to complete your enquiry.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-section" id="inca-trail" aria-labelledby="inca-heading">
+      <div class="container">
+        <div class="landing-split">
+          <div class="landing-photo">
+            <img src="https://images.unsplash.com/photo-1526392060635-9d6019884377?w=1200&q=80" alt="Machu Picchu in the mist, seen from above the terraces">
+          </div>
+          <div class="landing-copy">
+            <p class="section-eyebrow">The Inca Trail, on request</p>
+            <h2 id="inca-heading">A private Inca Trail, arranged on request</h2>
+            <p>You do not need to walk the Inca Trail to visit Machu Picchu. The Classic Peru sample itinerary uses the train. If the trail is what you want, it can be arranged on request, subject to permit availability through an authorised agency.</p>
+            <p>Inca Trail permits are limited and are sold through authorised operators on Tu Boleto. The trail network is capped at 750 visitors a day, and the route is closed in February. We can look into a departure for your dates. Until a named authorised operator is confirmed for the purchase, we will be plain about what can and cannot be arranged.</p>
+            <p>Price on request.</p>
+            <div class="landing-actions">
+              <a href="#enquire" class="btn btn-primary" data-interest="inca-trail">Enquire about the trail</a>
+              <a href="./trips/classic-peru.html" class="btn btn-outline">See Classic Peru by train</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-section landing-section--offset" id="tailor-made-peru" aria-labelledby="peru-heading">
+      <div class="container">
+        <div class="landing-split reverse">
+          <div class="landing-copy">
+            <p class="section-eyebrow">Tailor-made Peru</p>
+            <h2 id="peru-heading">A tailor-made Peru journey, starting with Classic Peru</h2>
+            <p>Classic Peru is a 10-day sample itinerary through Lima, the Sacred Valley, Machu Picchu, Cusco and Lake Titicaca. The listed itinerary is a starting point, not a fixed package you have to take as written. International flights are not included. A written quote will confirm what is covered for your dates.</p>
+            <p>If you want something quieter or more personal still, Highland Heritage on the Peru page includes the Andean railway, described there as the highest railway in the Americas, reaching Galera at 4,781 metres. The tourist train runs on set dates only.</p>
+            <p>Al designs the trip around your pace, lodging style and dates. Price on request.</p>
+            <div class="landing-actions">
+              <a href="#enquire" class="btn btn-primary" data-interest="tailor-made-peru">Enquire about Peru</a>
+              <a href="./trips/classic-peru.html" class="btn btn-outline">Classic Peru sample</a>
+              <a href="./peru.html" class="btn btn-outline">All Peru itineraries</a>
+            </div>
+          </div>
+          <div class="landing-photo">
+            <img src="https://images.unsplash.com/photo-1587595431973-160d0d94add1?w=1200&q=80" alt="Stone terraces and mountain peaks on a clear day in Peru">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-section" id="peru-bolivia" aria-labelledby="bolivia-heading">
+      <div class="container">
+        <div class="landing-split">
+          <div class="landing-photo">
+            <img src="https://images.unsplash.com/photo-1583901370237-2befec865f88?w=1200&q=80" alt="The Uyuni salt flats under a wide sky">
+          </div>
+          <div class="landing-copy">
+            <p class="section-eyebrow">Peru and Bolivia</p>
+            <h2 id="bolivia-heading">Peru and Bolivia, as one private journey</h2>
+            <p>Peru and Bolivia is a 14-day sample itinerary that combines Peru with Bolivia, including the Uyuni salt flats. It is a good starting point if you have more time and want both countries in one trip.</p>
+            <p>As with every Condor Trails journey, the published route is a sample. Al will shape the days around your dates and interests. Price on request.</p>
+            <div class="landing-actions">
+              <a href="#enquire" class="btn btn-primary" data-interest="peru-bolivia">Enquire about Peru and Bolivia</a>
+              <a href="./trips/peru-bolivia.html" class="btn btn-outline">See the 14-day sample</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-section landing-section--offset" id="al" aria-labelledby="al-heading">
+      <div class="container">
+        <div class="landing-about">
+          <p class="section-eyebrow">Your trip designer</p>
+          <h2 id="al-heading" class="section-heading" style="text-align: left;">Al McAllen, planning from Dublin</h2>
+          <p>Al McAllen (Aleksander Canchaya) is the founder of Condor Trails. He was born in Jauja, in Peru's central highlands, and he now lives in Dublin. He designs each trip himself: a private conversation first, then a written outline for your dates.</p>
+          <p>Condor Trails is an English-language company for travellers who want a high-end private journey, not a fixed group departure. Prices are on request. Use the form on this page to enquire.</p>
+          <div class="landing-actions">
+            <a href="#enquire" class="btn btn-primary">Start an enquiry</a>
+            <a href="./" class="btn btn-outline">Visit the main site</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="landing-footer">
+    <div class="container">
+      <div class="landing-footer-inner">
+        <div>
+          <p>Condor Trails, Dublin. Private, tailor-made trips in Peru and Latin America.</p>
+          <p><a href="tel:+353857604985">+353 85 760 4985</a></p>
+        </div>
+        <div>
+          <p><a href="./">Home</a> · <a href="./faq.html">FAQ</a> · <a href="./privacy.html">Privacy</a></p>
+          <p>This page is for private trip enquiries and is not listed in search.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./contact-forms.js"></script>
+  <script>
+    (function () {
+      var interestSelect = document.getElementById('landing-interest');
+      var map = {
+        'inca-trail': 'inca-trail',
+        'tailor-made-peru': 'tailor-made-peru',
+        'peru': 'tailor-made-peru',
+        'peru-bolivia': 'peru-bolivia'
+      };
+
+      function setInterest(value) {
+        if (!interestSelect || !value) return;
+        if (Array.prototype.some.call(interestSelect.options, function (opt) { return opt.value === value; })) {
+          interestSelect.value = value;
+        }
+      }
+
+      var hash = (window.location.hash || '').replace('#', '');
+      if (map[hash]) setInterest(map[hash]);
+
+      document.querySelectorAll('[data-interest]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          setInterest(link.getAttribute('data-interest'));
+        });
+      });
+
+      var mobileNav = document.getElementById('mobileNav');
+      var menuToggle = document.getElementById('menuToggle');
+      var mobileNavClose = document.getElementById('mobileNavClose');
+      var isNavOpen = false;
+
+      function openMobileNav() {
+        if (!mobileNav) return;
+        mobileNav.style.display = 'block';
+        requestAnimationFrame(function () { mobileNav.classList.add('open'); });
+        document.body.style.overflow = 'hidden';
+        if (menuToggle) menuToggle.setAttribute('aria-expanded', 'true');
+        isNavOpen = true;
+      }
+
+      function closeMobileNav() {
+        if (!mobileNav) return;
+        mobileNav.classList.remove('open');
+        document.body.style.overflow = '';
+        if (menuToggle) menuToggle.setAttribute('aria-expanded', 'false');
+        isNavOpen = false;
+        setTimeout(function () { mobileNav.style.display = 'none'; }, 350);
+      }
+
+      window.closeMobileNav = closeMobileNav;
+      if (menuToggle) menuToggle.addEventListener('click', openMobileNav);
+      if (mobileNavClose) mobileNavClose.addEventListener('click', closeMobileNav);
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && isNavOpen) closeMobileNav();
+      });
+    })();
+  </script>
+</body>
+</html>
