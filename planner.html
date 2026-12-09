@@ -1004,6 +1004,14 @@ Replace YOUR_PIXEL_ID with your actual Meta Pixel ID -->
       return;
     }
 
+    // The form is novalidate, so check the email format here (same pattern as quote.html).
+    const plannerEmailInput = document.getElementById('plannerEmail');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      plannerEmailInput.focus();
+      plannerEmailInput.reportValidity();
+      return;
+    }
+
     // TODO: Replace this mailto: fallback with a form-service endpoint
     // (e.g. Formspree) once an account is configured.
     const notes = document.getElementById('plannerNotes').value.trim();
