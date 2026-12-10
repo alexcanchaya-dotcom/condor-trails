@@ -92,7 +92,7 @@
     {
       keywords: ['language', 'spanish', 'english', 'speak', 'communicate', 'quechua'],
       q: 'Do I need to speak Spanish?',
-      a: 'Not at all. Our guides are fluent English speakers, and tourist areas across South America generally have some English. That said, learning a few basic Spanish phrases goes a long way and locals appreciate the effort. In Peru, you may also hear Quechua — our founder Aleksander\'s ancestral language. We\'ll teach you a few fun phrases before your trip.'
+      a: 'Not at all. Our guides are fluent English speakers, and tourist areas across South America generally have some English. That said, learning a few basic Spanish phrases goes a long way and locals appreciate the effort. In Peru, you may also hear Quechua — our founder\'s ancestral language. We\'ll teach you a few fun phrases before your trip.'
     },
     {
       keywords: ['internet', 'wifi', 'phone', 'sim', 'connectivity', 'signal'],
@@ -117,9 +117,9 @@
       a: 'Deposit and cancellation terms are set by our Peru operating partner and confirmed in your written quote. You pay the Operator, not Condor Trails. We will explain the terms in English before you book. Read the full picture on our <a href="./terms.html">Terms &amp; Conditions</a> page.'
     },
     {
-      keywords: ['who', 'about', 'condor trails', 'team', 'aleksander', 'founder', 'story'],
+      keywords: ['who', 'about', 'condor trails', 'team', 'founder', 'story'],
       q: 'Who is behind Condor Trails?',
-      a: 'Condor Trails was founded by Aleksander Canchaya, who has Quechua heritage from the Huanca people of Junín, Peru, and is based in Dublin, Ireland. We are the English-language sales front for his parents\' Lima tour operator, Maria Kralewska Turismo y Aventura S.A.C. (MK Tours; tourinca.com / mariakralewska.com.pe). You plan with us in English; you book and pay with them, and they run the trip on the ground.'
+      a: 'Condor Trails is a family-run travel company with Quechua heritage from the Huanca people of Junín, Peru, and is based in Dublin, Ireland. We are the English-language sales front for our family\'s Lima tour operator, Maria Kralewska Turismo y Aventura S.A.C. (MK Tours; tourinca.com / mariakralewska.com.pe). You plan with us in English; you book and pay with them, and they run the trip on the ground.'
     },
     {
       keywords: ['group', 'solo', 'family', 'couple', 'friends', 'private'],

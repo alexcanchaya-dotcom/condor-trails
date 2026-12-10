@@ -1,4 +1,4 @@
-# Condor Trails — items for Al to confirm
+# Condor Trails — items for the owner to confirm
 
 This pull request switches the site wording to the agreed agent model: Condor Trails is the English-language sales front; the traveller books and pays Maria Kralewska Turismo y Aventura S.A.C. (the Operator); Condor earns a fee.
 
