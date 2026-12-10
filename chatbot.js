@@ -104,7 +104,7 @@
     {
       keywords: ['book', 'booking', 'reserve', 'how to book', 'get started', 'plan'],
       q: 'How do I book a trip?',
-      a: 'Start with an enquiry — fill out the <a href="#contact">contact form</a> or call <a href="tel:+353857604985">+353 85 760 4985</a>. Condor Trails will come back to you in English with a written quote prepared with our Peru operating partner. If you decide to go ahead, you book and pay the Peruvian company directly. There is no payment to Condor Trails to make an enquiry.'
+      a: 'Start with an enquiry — fill out the <a href="#contact">contact form</a>. Condor Trails will come back to you in English with a written quote prepared with our Peru operating partner. If you decide to go ahead, you book and pay the Peruvian company directly. There is no payment to Condor Trails to make an enquiry.'
     },
     {
       keywords: ['price', 'cost', 'budget', 'expensive', 'how much', 'afford', 'cheap'],
@@ -129,7 +129,7 @@
     {
       keywords: ['contact', 'email', 'phone', 'call', 'reach', 'talk'],
       q: 'How can I contact you?',
-      a: 'You can reach us several ways:<br>• <b>Phone</b>: <a href="tel:+353857604985">+353 85 760 4985</a><br>• <b>Email</b>: via our <a href="#contact">contact form</a><br>• <b>Social</b>: Find us on Instagram and YouTube<br><br>We typically respond within 24 hours.'
+      a: 'You can reach us several ways:<br>• <b>Email</b>: via our <a href="#contact">contact form</a><br>• <b>Social</b>: Find us on Instagram and YouTube<br><br>We typically respond within 24 hours.'
     }
   ];
 
@@ -167,7 +167,7 @@
     }
 
     if (bestScore >= 1.5) return best.a;
-    return 'I\'m not sure about that one — but our team definitely can help. <a href="#contact">Send us a message</a> or call <a href="tel:+353857604985">+353 85 760 4985</a> and we\'ll get back to you within 24 hours.';
+    return 'I\'m not sure about that one — but our team definitely can help. <a href="#contact">Send us a message</a> and we\'ll get back to you within 24 hours.';
   }
 
   // ── Build DOM ───────────────────────────────────────────────
