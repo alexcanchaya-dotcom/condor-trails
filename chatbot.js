@@ -104,7 +104,7 @@
     {
       keywords: ['book', 'booking', 'reserve', 'how to book', 'get started', 'plan'],
       q: 'How do I book a trip?',
-      a: 'Simple — fill out the <a href="#contact">contact form</a> with your travel dates, interests, and group size. We\'ll get back to you within 24 hours with a personalised proposal. There\'s no commitment until you\'re happy with the plan. You can also call us at <a href="tel:+353857604985">+353 85 760 4985</a>.'
+      a: 'Simple — fill out the <a href="#contact">contact form</a> with your travel dates, interests, and group size. We\'ll get back to you within 24 hours with a personalised proposal. There\'s no commitment until you\'re happy with the plan.'
     },
     {
       keywords: ['price', 'cost', 'budget', 'expensive', 'how much', 'afford', 'cheap'],
@@ -124,7 +124,7 @@
     {
       keywords: ['contact', 'email', 'phone', 'call', 'reach', 'talk'],
       q: 'How can I contact you?',
-      a: 'You can reach us several ways:<br>• <b>Phone</b>: <a href="tel:+353857604985">+353 85 760 4985</a><br>• <b>Email</b>: via our <a href="#contact">contact form</a><br>• <b>Social</b>: Find us on Instagram and YouTube<br><br>We typically respond within 24 hours.'
+      a: 'You can reach us several ways:<br>• <b>Email</b>: via our <a href="#contact">contact form</a><br>• <b>Social</b>: Find us on Instagram and YouTube<br><br>We typically respond within 24 hours.'
     }
   ];
 
@@ -162,7 +162,7 @@
     }
 
     if (bestScore >= 1.5) return best.a;
-    return 'I\'m not sure about that one — but our team definitely can help. <a href="#contact">Send us a message</a> or call <a href="tel:+353857604985">+353 85 760 4985</a> and we\'ll get back to you within 24 hours.';
+    return 'I\'m not sure about that one — but our team definitely can help. <a href="#contact">Send us a message</a> and we\'ll get back to you within 24 hours.';
   }
 
   // ── Build DOM ───────────────────────────────────────────────
