@@ -1,10 +1,10 @@
-# Condor Trails — items for Al to confirm (copy accuracy)
+# Condor Trails — items for the owner to confirm (copy accuracy)
 
 This pull request only fixes copy that was inaccurate or unverified. It does not change the agent-model wording in pull request 3.
 
-Pull request 3 (`feat/agent-model-wording`) already has its own `docs/AL-REVIEW.md` with commercial and legal items. If both pull requests are merged, combine the two lists. This file covers only the copy-accuracy items below.
+Pull request 3 (`feat/agent-model-wording`) already has its own `docs/OWNER-REVIEW.md` with commercial and legal items. If both pull requests are merged, combine the two lists. This file covers only the copy-accuracy items below.
 
-Nothing here invents a replacement figure. Visitor-facing prices that clash were left as they were, with a `TODO-ALCONFIRM` comment in the source.
+Nothing here invents a replacement figure. Visitor-facing prices that clash were left as they were, with a `TODO-OWNERCONFIRM` comment in the source.
 
 ---
 
@@ -30,11 +30,11 @@ Nothing here invents a replacement figure. Visitor-facing prices that clash were
 
 ## Homepage claims confirmed fictitious (19 Nov 2026)
 
-8. **Trust bar (index.html).** On 19 November 2026 (Europe/Dublin), Al confirmed that the remaining "15+" Years Experience and "50+" Local Expert Guides figures are fictitious, as are the already-hidden "2,000+" Happy Travelers and "98%" Would Recommend figures. The whole trust bar is now commented out, not deleted, so the page is not left with an empty bar. The hero scroll previously targeted #trust and now goes to #destinations. Real, sourced figures may replace this later.
+8. **Trust bar (index.html).** On 19 November 2026 (Europe/Dublin), the owner confirmed that the remaining "15+" Years Experience and "50+" Local Expert Guides figures are fictitious, as are the already-hidden "2,000+" Happy Travelers and "98%" Would Recommend figures. The whole trust bar is now commented out, not deleted, so the page is not left with an empty bar. The hero scroll previously targeted #trust and now goes to #destinations. Real, sourced figures may replace this later.
 
-9. **All homepage testimonials (index.html).** On 19 November 2026, Al confirmed that the remaining testimonials are fictitious: David Chen, Emma Blackwell, Marcus and Lisa Rivera, Hannah Johansson, and Robert and Patricia Hayes, as well as the already-hidden Sarah and James Mitchell "Classic Peru · 14 days" card. The whole testimonials section is now commented out, not deleted, so the page is not left with an empty carousel. The carousel script exits cleanly when that markup is absent. Real guest reviews may replace this later.
+9. **All homepage testimonials (index.html).** On 19 November 2026, the owner confirmed that the remaining testimonials are fictitious: David Chen, Emma Blackwell, Marcus and Lisa Rivera, Hannah Johansson, and Robert and Patricia Hayes, as well as the already-hidden Sarah and James Mitchell "Classic Peru · 14 days" card. The whole testimonials section is now commented out, not deleted, so the page is not left with an empty carousel. The carousel script exits cleanly when that markup is absent. Real guest reviews may replace this later.
 
-10. **Search for real testimonials on tourinca.com (19 Nov 2026).** Al said real testimonials from his parents' Peru agency, Maria Kralewska Turismo y Aventura S.A.C. (tourinca.com), may be used. A same-day search found **no published customer testimonials with a reviewer name** that could be placed in the carousel. Nothing was invented, and no third-party forum post was used. Sources checked:
+10. **Search for real testimonials on tourinca.com (19 Nov 2026).** The owner said real testimonials from his parents' Peru agency, Maria Kralewska Turismo y Aventura S.A.C. (tourinca.com), may be used. A same-day search found **no published customer testimonials with a reviewer name** that could be placed in the carousel. Nothing was invented, and no third-party forum post was used. Sources checked:
 
     - https://tourinca.com and https://www.tourinca.com (homepage only; `products.html` is a 404)
     - The linked current site https://www.mariakralewska.com.pe/ (Polish home, English `/en/home/`, Spanish `/es/inicio/`, all 30 WordPress pages, posts, comments, and the empty `project` content type)
@@ -60,5 +60,5 @@ Nothing here invents a replacement figure. Visitor-facing prices that clash were
 
 - The "All Inclusive" badge on Classic Peru was replaced with "Selected meals included", which matches the listed inclusions (daily breakfast and four dinners). International flights, insurance, personal expenses and tips remain listed as not included. The same badge still appears on some other trip pages and was left untouched.
 - "World's highest railway" was changed to "the highest railway in the Americas." Galera is shown as 4,781 m. Highland Heritage now says the tourist train runs on set dates only.
-- On 19 November 2026, the fictitious trust bar and the whole testimonials section were commented out, not deleted, after Al confirmed they were not real. No replacement testimonials were added, because none were found on tourinca.com or its linked public review pages.
+- On 19 November 2026, the fictitious trust bar and the whole testimonials section were commented out, not deleted, after the owner confirmed they were not real. No replacement testimonials were added, because none were found on tourinca.com or its linked public review pages.
 - No files were deleted. This pull request is not merged. No DNS or GitHub Pages settings were changed.

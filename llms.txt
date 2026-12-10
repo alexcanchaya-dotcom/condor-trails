@@ -2,7 +2,7 @@
 
 > Condor Trails is an English-language travel company based in Dublin. We arrange tailor-made tours in Peru and across Latin America. Prices are on request. To enquire, use the form on this website.
 
-The public website is https://condortrails.com. Condor Trails was founded by Aleksander Canchaya.
+The public website is https://condortrails.com.
 
 ## Sample trips
 
