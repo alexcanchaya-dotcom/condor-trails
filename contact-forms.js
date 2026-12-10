@@ -29,8 +29,13 @@
       if ((type === "checkbox" || type === "radio") && !el.checked) return;
       if (type === "submit" || type === "button") return;
       var value = el.value;
-      if (el.tagName === "SELECT" && el.selectedOptions && el.selectedOptions[0]) {
-        value = el.selectedOptions[0].textContent.replace(/\s+/g, " ").trim();
+      // Placeholder options ("Select country", "Select timing") have an empty
+      // value. Leave them out so they do not appear in the enquiry email.
+      if (el.tagName === "SELECT") {
+        if (value == null || String(value).trim() === "") return;
+        if (el.selectedOptions && el.selectedOptions[0]) {
+          value = el.selectedOptions[0].textContent.replace(/\s+/g, " ").trim();
+        }
       }
       if (value == null || String(value).trim() === "") return;
       lines.push(el.name + ": " + String(value).trim());

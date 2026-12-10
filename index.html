@@ -1121,6 +1121,14 @@ Replace YOUR_PIXEL_ID with your actual Meta Pixel ID -->
         return;
       }
 
+      // The form is novalidate, so check the email format here (same pattern as quote.html).
+      const emailInput = document.getElementById('email');
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        emailInput.focus();
+        emailInput.reportValidity();
+        return;
+      }
+
       // TODO: Replace this mailto: fallback with a form-service endpoint
       // (e.g. Formspree) once an account is configured.
       const body = condorTrailsFormValuesAsBody(contactForm);
