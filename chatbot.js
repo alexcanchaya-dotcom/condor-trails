@@ -92,7 +92,7 @@
     {
       keywords: ['language', 'spanish', 'english', 'speak', 'communicate', 'quechua'],
       q: 'Do I need to speak Spanish?',
-      a: 'Not at all. Our guides are fluent English speakers, and tourist areas across South America generally have some English. That said, learning a few basic Spanish phrases goes a long way and locals appreciate the effort. In Peru, you may also hear Quechua — our founder Aleksander\'s ancestral language. We\'ll teach you a few fun phrases before your trip.'
+      a: 'Not at all. Our guides are fluent English speakers, and tourist areas across South America generally have some English. That said, learning a few basic Spanish phrases goes a long way and locals appreciate the effort. In Peru, you may also hear Quechua — our founder\'s ancestral language. We\'ll teach you a few fun phrases before your trip.'
     },
     {
       keywords: ['internet', 'wifi', 'phone', 'sim', 'connectivity', 'signal'],
@@ -112,9 +112,9 @@
       a: 'Every trip is custom, so pricing varies. We do not publish prices on the site until our Peru operating partner confirms them. Tell us what you\'re comfortable with and we\'ll send a written quote.'
     },
     {
-      keywords: ['who', 'about', 'condor trails', 'team', 'aleksander', 'founder', 'story'],
+      keywords: ['who', 'about', 'condor trails', 'team', 'founder', 'story'],
       q: 'Who is behind Condor Trails?',
-      a: 'Condor Trails was founded by Aleksander Canchaya, who has Quechua heritage from the Huanca people of Junín, Peru, and is based in Dublin, Ireland. His family runs a travel agency in Peru (tourinca.com), specialising in South American journeys. Every trip we design draws on deep local knowledge, family connections, and genuine passion for the continent.'
+      a: 'Condor Trails is a family-run travel company with Quechua heritage from the Huanca people of Junín, Peru, and is based in Dublin, Ireland. Our family runs a travel agency in Peru (tourinca.com), specialising in South American journeys. Every trip we design draws on deep local knowledge, family connections, and genuine passion for the continent.'
     },
     {
       keywords: ['group', 'solo', 'family', 'couple', 'friends', 'private'],
