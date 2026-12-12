@@ -1667,3 +1667,59 @@ footer {
 .trip-inquiry-form .form-textarea {
   min-height: 96px;
 }
+
+
+/* ============================================
+   ENQUIRY FALLBACK PANEL (shown when the email app may not have opened)
+   ============================================ */
+.enquiry-fallback {
+  margin: var(--space-6) auto 0;
+  max-width: 560px;
+  padding: var(--space-5);
+  text-align: left;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+.enquiry-fallback-title {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-base);
+  color: var(--color-text);
+}
+.enquiry-fallback-help {
+  margin: 0 0 var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+.enquiry-fallback-text {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: var(--space-3);
+  font: inherit;
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  color: var(--color-text);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  resize: vertical;
+}
+.enquiry-fallback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+.enquiry-fallback-actions .btn {
+  flex: 1 1 200px;
+  justify-content: center;
+  text-align: center;
+  min-height: 44px;
+}
+.enquiry-fallback-status {
+  min-height: 1.4em;
+  margin: var(--space-3) 0 0;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}

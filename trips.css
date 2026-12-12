@@ -587,6 +587,12 @@
     display: none;
   }
 
+  /* Fade the right edge while more highlights can be swiped into view */
+  .trip-highlights-grid.has-more {
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 48px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 48px), transparent);
+  }
+
   .trip-includes-grid {
     grid-template-columns: 1fr;
     gap: var(--space-5);
